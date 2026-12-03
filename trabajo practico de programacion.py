@@ -64,5 +64,3 @@ while True:
         print("Opción no válida. Por favor, intentá de nuevo.")
 
 conexion.close()
-
-4. Luego volví a ejecutar el archivo y al consultar el 
